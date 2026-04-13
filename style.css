@@ -1,0 +1,78 @@
+body{
+    background-color: rgb(236, 163, 111);
+}
+
+.titulo {
+    color: rgb(91, 57, 14);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.t{
+    color: rgb(91, 57, 14);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 100;
+    font-size: 40px;
+
+}
+.sub{
+    color: rgb(0, 0, 0);
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.im{
+    margin-left: 67px;
+}
+
+#pre{
+    color: rgb(91, 57, 14);
+    font-size: 26px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+#nom{
+    color: rgb(15, 15, 90);
+}
+
+p{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    height: 20%;
+    margin: 50px;
+}
+
+#re{
+    font-size: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+nav{
+    color: rgb(91, 57, 14);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    display: flex;
+ }
+ a{
+    margin-left: 20px;
+ }
+
+.boton{
+    background-color: rgb(236, 163, 111);
+    color: rgb(255, 255, 255);
+    font-size: 17px;
+    display: block;
+    justify-content: center;
+}
+
+#cuadrado{
+    background-color: rgb(128, 104, 52);
+    font-size: 18px;
+}
+
+.primero{
+    display: flex;
+    justify-content: center;
+    
+}
+
+.segundo{
+    display: block;
+    margin: 20px;
+}
